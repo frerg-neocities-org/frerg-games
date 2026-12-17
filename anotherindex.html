@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body, html { 
+      margin: 0; 
+      padding: 0; 
+      width: 100%; 
+      height: 100%; 
+      background: #000; 
+      overflow: hidden; 
+    }
+    ruffle-player, embed { 
+      width: 100%; 
+      height: 100%; 
+    }
+  </style>
+  <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+  <script>
+    window.RufflePlayer = window.RufflePlayer || {};
+    window.RufflePlayer.config = {
+      "autoplay": "on",
+      "unmuteOverlay": "hidden"
+    };
+  </script>
+</head>
+<body>
+  <embed src="./pizzeria.swf" width="100%" height="100%">
+</body>
+</html>
